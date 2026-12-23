@@ -1,0 +1,188 @@
+{
+  "title": "ИЛБИРС — Тоодогу көзгө көрүнбөгөн күч",
+  "handle": "@KyrgyzCombat",
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "grade": "tactical-dark",
+  "grain": 0.014,
+  "show_progress_bar": true,
+  "show_reticle": true,
+  "emblem": "./assets/ilbirs_emblem.png",
+  "music": "./assets/music.mp3",
+  "music_volume": 0.90,
+  "sfx_volume": 0.78,
+  "voiceover": null,
+  "shots": [
+    {
+      "type": "clip",
+      "src": "./assets/clip1_operator.mp4",
+      "start": 0.0,
+      "duration": 3.5,
+      "zoom_start": 1.0,
+      "zoom_end": 1.06,
+      "chapter": "01 / «ИЛБИРС»",
+      "telemetry": "42.87°N 74.59°E  •  ALT 3850M",
+      "transition": "none",
+      "shake": 0.45,
+      "hook": {
+        "kicker": "КЫРГЫЗСТАНДЫН АТАЙЫН КҮЧТӨРҮ",
+        "headline": "ТООДОГУ КӨЗГӨ\nКӨРҮНБӨГӨН КҮЧ",
+        "accent_word": "КҮЧ",
+        "enter_sec": 0.12
+      },
+      "sfx": [
+        {"at": 0.12, "type": "hit", "gain": 0.90},
+        {"at": 3.0, "type": "whoosh", "gain": 0.65}
+      ]
+    },
+    {
+      "type": "clip",
+      "src": "./assets/clip2_heli.mp4",
+      "start": 0.0,
+      "duration": 3.9,
+      "zoom_start": 1.0,
+      "zoom_end": 1.06,
+      "chapter": "01 / «ИЛБИРС»",
+      "telemetry": "TIEN SHAN SECTOR  •  AIRBORNE",
+      "transition": "scan_wipe",
+      "card": {
+        "title": "БИЙИК ТООЛУУ ЭЛИТА",
+        "bullets": [
+          "Деңиз деңгээлинен 3 500+ м бийиктикте",
+          "Аба-десанттык жана тоолук операциялар"
+        ],
+        "enter_sec": 0.25
+      },
+      "sfx": [
+        {"at": 0.25, "type": "ui_click", "gain": 0.70},
+        {"at": 3.4, "type": "whoosh", "gain": 0.60}
+      ]
+    },
+    {
+      "type": "clip",
+      "src": "./assets/clip3_patrol.mp4",
+      "start": 0.0,
+      "duration": 3.8,
+      "zoom_start": 1.01,
+      "zoom_end": 1.07,
+      "chapter": "02 / ТАКТИКА",
+      "telemetry": "SQUAD RECON  •  COMBAT READY",
+      "transition": "hard_punch",
+      "card": {
+        "title": "ЫКЧАМ ЧАЛГЫН ЖАНА ТАРТИП",
+        "bullets": [
+          "Күндүр-түндүр күжүрмөн даярдык",
+          "Антитеррордук атайын тапшырмалар"
+        ],
+        "enter_sec": 0.22
+      },
+      "sfx": [
+        {"at": 0.0, "type": "hit", "gain": 0.68},
+        {"at": 0.22, "type": "ui_click", "gain": 0.70}
+      ]
+    },
+    {
+      "type": "image",
+      "src": "./assets/drone_ops.png",
+      "duration": 3.0,
+      "zoom_start": 1.02,
+      "zoom_end": 1.13,
+      "pan_x": 0.015,
+      "pan_y": -0.02,
+      "chapter": "03 / ТЕХНОЛОГИЯ",
+      "telemetry": "FPV RECON  •  NIGHT OPTICS",
+      "transition": "scan_wipe",
+      "card": {
+        "title": "ЗАМАНБАП ТЕХНОЛОГИЯ",
+        "bullets": [
+          "Дрон чалгындоо жана түнкү оптика",
+          "Тоо шартында жогорку тактык"
+        ],
+        "enter_sec": 0.18
+      },
+      "sfx": [
+        {"at": 0.18, "type": "ui_click", "gain": 0.72},
+        {"at": 1.4, "type": "riser", "gain": 0.85}
+      ]
+    },
+    {
+      "type": "clip",
+      "src": "./assets/clip2_heli.mp4",
+      "start": 2.6,
+      "duration": 1.8,
+      "zoom_start": 1.05,
+      "zoom_end": 1.14,
+      "chapter": "«ИЛБИРС»",
+      "telemetry": "SECTOR ACTIVE  •  HIGH ALTITUDE",
+      "transition": "whip_flash",
+      "shake": 0.60,
+      "quote": {
+        "line1": "ТООДОЙ БЕКЕМ",
+        "line2": "БОЛСОҢ —",
+        "highlight": "ТООДОЙ БЕКЕМ",
+        "enter_sec": 0.06
+      },
+      "sfx": [
+        {"at": 0.0, "type": "bass_drop", "gain": 1.0}
+      ]
+    },
+    {
+      "type": "clip",
+      "src": "./assets/clip3_patrol.mp4",
+      "start": 2.4,
+      "duration": 2.0,
+      "zoom_start": 1.04,
+      "zoom_end": 1.13,
+      "chapter": "«ИЛБИРС»",
+      "telemetry": "ТАРТИП • ЭРДИК • НАМЫС",
+      "transition": "hard_punch",
+      "shake": 0.45,
+      "quote": {
+        "line1": "ЧЕК АРА ДА,",
+        "line2": "ЖҮРӨК ДА",
+        "highlight": "ЖҮРӨК ДА",
+        "enter_sec": 0.06
+      },
+      "sfx": [
+        {"at": 0.0, "type": "hit", "gain": 0.85}
+      ]
+    },
+    {
+      "type": "clip",
+      "src": "./assets/clip1_operator.mp4",
+      "start": 2.2,
+      "duration": 2.6,
+      "zoom_start": 1.03,
+      "zoom_end": 1.13,
+      "chapter": "«ИЛБИРС»",
+      "telemetry": "МЕКЕН ҮЧҮН!",
+      "transition": "whip_flash",
+      "shake": 0.45,
+      "quote": {
+        "line1": "ТИТИРЕБЕЙТ.",
+        "line2": "МЕКЕН ҮЧҮН!",
+        "highlight": "МЕКЕН ҮЧҮН!",
+        "enter_sec": 0.08
+      },
+      "sfx": [
+        {"at": 0.0, "type": "hit", "gain": 0.92}
+      ]
+    },
+    {
+      "type": "outro",
+      "duration": 5.0,
+      "transition": "crossfade",
+      "flag": true,
+      "emblem": "./assets/ilbirs_emblem.png",
+      "subtitle": "КЫРГЫЗСТАНДЫН АТАЙЫН КҮЧТӨРҮ",
+      "motto": "БИР ЭЛ • БИР КҮЧ • БИР МЕКЕН",
+      "cta": "КИЙИНКИ РОЛИК КАЙСЫ БӨЛҮК ЖӨНҮНДӨ БОЛСУН?",
+      "handle": "@KyrgyzCombat",
+      "sfx": [
+        {"at": 1.8, "type": "hit", "gain": 0.70},
+        {"at": 0.2, "type": "drone_amb", "gain": 0.40}
+      ]
+    }
+  ]
+}
